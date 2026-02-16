@@ -119,6 +119,20 @@ This repo now includes a Dockerized Airflow setup with separate DAGs for:
    - `http://localhost:8080` (default: `admin` / `admin`)
 4. Enable DAGs and trigger runs.
 
+### Example `.env.airflow`
+```env
+# Copy to .env.airflow and fill values
+AIRFLOW_UID=50000
+AIRFLOW_PROJ_DIR=.
+
+# Pipeline runtime vars
+YOUTUBE_API_KEY=your_youtube_api_key_here
+PIPELINE_DB_PATH=/opt/airflow/project/data/duckdb/youtube.duckdb
+MAX_VIDEOS_PER_CHANNEL=300
+VIDEO_SNAPSHOT_MIN_ROWS=100
+YOUTUBE_API_POOL=duckdb_writer
+```
+
 ### Recommended Operation
 - Run `youtube_daily_pipeline` every day.
 - Run `youtube_discovery_refresh` separately (daily or every few days) to keep API usage controlled.
