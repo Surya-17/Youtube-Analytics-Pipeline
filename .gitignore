@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# DuckDB
+*.duckdb
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+
+# Airflow (if you add later)
+airflow.db

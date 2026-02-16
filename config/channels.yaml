@@ -1,0 +1,25 @@
+channels:
+- handle: '@UnitedGamer'
+  title: UnitedGamer
+  channel_id: UCOxdVScJgZHg7FlMv_CVsGA
+  uploads_playlist_id: UUOxdVScJgZHg7FlMv_CVsGA
+- handle: '@ValorantCurios'
+  title: Valorant Curios
+  channel_id: UCEDEmnX_g9R2ig7ijQiSJjQ
+  uploads_playlist_id: UUEDEmnX_g9R2ig7ijQiSJjQ
+- handle: '@MrBeast'
+  title: MrBeast
+  channel_id: UCX6OQ3DkcsbYNE6H8uQQuVA
+  uploads_playlist_id: UUX6OQ3DkcsbYNE6H8uQQuVA
+- handle: '@Netflix'
+  title: Netflix
+  channel_id: UCWOA1ZGywLbqmigxE4Qlvuw
+  uploads_playlist_id: UUWOA1ZGywLbqmigxE4Qlvuw
+- handle: '@GothamChess'
+  title: GothamChess
+  channel_id: UCQHX6ViZmPsWiYSFAyS0a3Q
+  uploads_playlist_id: UUQHX6ViZmPsWiYSFAyS0a3Q
+- handle: '@Formula1'
+  title: FORMULA 1
+  channel_id: UCB_qr75-ydFVKSF9Dmo6izg
+  uploads_playlist_id: UUB_qr75-ydFVKSF9Dmo6izg
